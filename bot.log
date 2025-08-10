@@ -1,0 +1,1218 @@
+2025-04-30 13:17:15,910 - ERROR - Bot crashed: 6206913849
+2025-04-30 13:27:23,186 - ERROR - BOT_TOKEN not set in environment variables
+2025-04-30 13:31:35,336 - ERROR - BOT_TOKEN not set in environment variables
+2025-04-30 13:34:31,535 - INFO - User 6528824512 started creating new account
+2025-04-30 13:35:11,706 - INFO - User 6528824512 started creating new account
+2025-04-30 13:35:28,042 - INFO - User concuxink created by chat_id 6528824512
+2025-04-30 13:40:51,338 - ERROR - BOT_TOKEN not set in environment variables
+2025-04-30 13:41:07,762 - ERROR - BOT_TOKEN not set in environment variables
+2025-04-30 13:42:18,109 - INFO - User 6528824512 started creating new account
+2025-04-30 13:42:29,581 - INFO - User concuheoua created and added to Remote Desktop Users by chat_id 6528824512
+2025-04-30 13:42:29,957 - INFO - User concuheoua created by chat_id 6528824512
+2025-04-30 20:22:00,008 - INFO - User 6320140945 started creating new account
+2025-04-30 20:22:00,012 - INFO - User 5380089787 started creating new account
+2025-04-30 20:22:00,617 - INFO - User 6455371405 started creating new account
+2025-04-30 20:22:37,703 - INFO - User 6206913849 started creating new account
+2025-04-30 20:22:48,231 - INFO - User concuhuhu created and added to Remote Desktop Users by chat_id 6206913849
+2025-04-30 20:22:48,681 - INFO - User concuhuhu created by chat_id 6206913849
+2025-04-30 20:24:39,976 - INFO - User Hana created and added to Remote Desktop Users by chat_id 6320140945
+2025-04-30 20:24:40,379 - INFO - User Hana created by chat_id 6320140945
+2025-04-30 20:25:25,584 - INFO - User 5380089787 started creating new account
+2025-04-30 20:25:39,385 - INFO - User furina4800 created and added to Remote Desktop Users by chat_id 5380089787
+2025-04-30 20:25:39,785 - INFO - User furina4800 created by chat_id 5380089787
+2025-04-30 20:29:09,874 - INFO - User 6803710776 started creating new account
+2025-04-30 20:30:04,655 - WARNING - Attempt to create existing user admin by chat_id 6803710776
+2025-04-30 20:30:28,657 - INFO - User 6803710776 started creating new account
+2025-04-30 20:30:42,979 - INFO - User admin123 created and added to Remote Desktop Users by chat_id 6803710776
+2025-04-30 20:30:43,385 - INFO - User admin123 created by chat_id 6803710776
+2025-04-30 20:35:09,896 - INFO - User 7321874779 started creating new account
+2025-04-30 21:16:47,564 - ERROR - Error creating user naoko: Command '['net', 'user', 'naoko', '123456789okPro@', '/add']' returned non-zero exit status 3221225786.
+2025-04-30 21:39:16,215 - INFO - User 6634675427_started request for new account
+2025-04-30 21:40:20,048 - INFO - User 7321874779_started request for new account
+2025-04-30 21:40:45,129 - ERROR - Error checking group membership: A request to the Telegram API was unsuccessful. Error code: 400. Description: Bad Request: invalid user_id specified
+2025-04-30 21:41:00,210 - ERROR - Error checking group membership: A request to the Telegram API was unsuccessful. Error code: 400. Description: Bad Request: invalid user_id specified
+2025-04-30 21:41:17,888 - INFO - User 6872893403_started request for new account
+2025-04-30 21:41:43,097 - INFO - User 6643432226_started request for new account
+2025-04-30 21:45:16,451 - ERROR - Error checking group membership: A request to the Telegram API was unsuccessful. Error code: 400. Description: Bad Request: invalid user_id specified
+2025-04-30 21:45:21,491 - INFO - User 6206913849_started request for new account
+2025-04-30 21:45:46,532 - ERROR - Error checking group membership: A request to the Telegram API was unsuccessful. Error code: 400. Description: Bad Request: invalid user_id specified
+2025-04-30 21:46:10,199 - INFO - User Admincucu created and added to Remote Desktop Users by chat_id 6206913849
+2025-04-30 21:46:11,003 - INFO - User Admincucu approved by admin 6528824512
+2025-04-30 21:47:08,646 - INFO - User 6206913849 started request for new account
+2025-04-30 21:47:37,852 - ERROR - Bot crashed: table pending_requests has no column named ram
+2025-04-30 21:48:39,307 - INFO - User 6206913849 started request for new account
+2025-04-30 21:53:12,150 - INFO - User 6634675427 started request for new account
+2025-04-30 21:53:26,479 - INFO - User 6206913849 started request for new account
+2025-04-30 21:54:01,487 - INFO - User 6206913849 started request for new account
+2025-04-30 21:54:33,022 - INFO - User 6206913849 started login attempt
+2025-04-30 21:55:07,345 - INFO - User Adminhuhi rejected by admin 6528824512
+2025-04-30 22:04:14,546 - WARNING - BOT_TOKEN not set, using default token
+2025-04-30 22:04:17,525 - INFO - User 6946329654 started request for new account
+2025-04-30 22:04:41,714 - INFO - User 6206913849 started request for new account
+2025-04-30 22:06:00,955 - INFO - Deleted account Admincucu for chat_id 6206913849
+2025-04-30 22:06:01,771 - INFO - User Admincucu deleted by admin 6528824512
+2025-04-30 22:10:33,150 - WARNING - BOT_TOKEN not set, using default token
+2025-04-30 22:11:48,778 - INFO - User 6528824512 started request for new account
+2025-04-30 22:12:08,837 - INFO - User Freevatly created and added to Remote Desktop Users by chat_id 6528824512
+2025-04-30 22:12:09,755 - INFO - User Freevatly approved by admin 6528824512
+2025-04-30 22:12:09,999 - INFO - User 5523842976 started request for new account
+2025-04-30 22:12:50,328 - WARNING - BOT_TOKEN not set, using default token
+2025-04-30 22:13:06,947 - INFO - User 5523842976 started request for new account
+2025-04-30 22:16:21,479 - INFO - User hzzmonet2006 created and added to Remote Desktop Users by chat_id 5523842976
+2025-04-30 22:16:23,079 - INFO - User hzzmonet2006 approved by admin 6528824512
+2025-04-30 22:18:20,330 - INFO - User 6946329654 started request for new account
+2025-04-30 22:18:31,613 - INFO - User 6142905379 started request for new account
+2025-04-30 22:18:38,069 - INFO - User 6404791712 started request for new account
+2025-04-30 22:18:46,463 - INFO - User ccxzczxcz created and added to Remote Desktop Users by chat_id 6946329654
+2025-04-30 22:18:47,262 - INFO - User ccxzczxcz approved by admin 6528824512
+2025-04-30 22:19:27,265 - INFO - User 5641725404 started request for new account
+2025-04-30 22:19:52,010 - INFO - User ducgahd1102 created and added to Remote Desktop Users by chat_id 5641725404
+2025-04-30 22:19:53,009 - INFO - User ducgahd1102 approved by admin 6528824512
+2025-04-30 22:20:41,939 - INFO - User 6634675427 started request for new account
+2025-04-30 22:23:44,422 - INFO - User 5746258877 started request for new account
+2025-04-30 22:24:37,313 - INFO - User yutymc2011 created and added to Remote Desktop Users by chat_id 6634675427
+2025-04-30 22:24:38,288 - INFO - User Yeuemthao created and added to Remote Desktop Users by chat_id 6404791712
+2025-04-30 22:24:39,032 - INFO - User yutymc2011 approved by admin 6528824512
+2025-04-30 22:24:39,164 - INFO - User Yeuemthao approved by admin 6528824512
+2025-04-30 22:28:51,162 - INFO - User qhuydzaicuto created and added to Remote Desktop Users by chat_id 5746258877
+2025-04-30 22:28:51,166 - INFO - User DemoHellllllllo created and added to Remote Desktop Users by chat_id 6142905379
+2025-04-30 22:28:52,028 - INFO - User DemoHellllllllo approved by admin 6528824512
+2025-04-30 22:28:52,049 - INFO - User qhuydzaicuto approved by admin 6528824512
+2025-04-30 22:28:52,690 - INFO - User 6946329654 started request for new account
+2025-04-30 22:31:25,202 - INFO - User 6643432226 started request for new account
+2025-04-30 22:31:29,421 - INFO - User 6387408488 started request for new account
+2025-04-30 22:32:07,229 - INFO - User kha created and added to Remote Desktop Users by chat_id 6387408488
+2025-04-30 22:32:08,089 - INFO - User kha approved by admin 6528824512
+2025-04-30 22:33:06,196 - INFO - User 5127142933 started request for new account
+2025-04-30 22:34:06,311 - INFO - User Khanhduyduy created and added to Remote Desktop Users by chat_id 5127142933
+2025-04-30 22:34:07,391 - INFO - User Khanhduyduy approved by admin 6528824512
+2025-04-30 22:34:16,788 - ERROR - Error creating user treogameonline: Command '['net', 'user', 'treogameonline', 'treogameonline2K6@', '/add']' returned non-zero exit status 2.
+2025-04-30 22:34:16,918 - INFO - User treogameonline created and added to Remote Desktop Users by chat_id 6643432226
+2025-04-30 22:34:17,778 - INFO - User treogameonline approved by admin 6528824512
+2025-04-30 22:37:28,447 - INFO - User 5380089787 started request for new account
+2025-04-30 22:38:08,764 - WARNING - Attempt to create existing user furina4800 by chat_id 5380089787
+2025-04-30 22:42:15,445 - INFO - User 1826639867 started request for new account
+2025-04-30 22:43:11,017 - INFO - User xduyhoangg created and added to Remote Desktop Users by chat_id 1826639867
+2025-04-30 22:43:12,346 - INFO - User xduyhoangg approved by admin 6528824512
+2025-04-30 22:46:48,301 - INFO - User 7416972310 started request for new account
+2025-04-30 22:47:50,026 - INFO - User 6433666806 started request for new account
+2025-04-30 22:50:30,683 - INFO - User 6946329654 started request for new account
+2025-04-30 22:50:34,474 - INFO - User hutao created and added to Remote Desktop Users by chat_id 7416972310
+2025-04-30 22:50:35,208 - INFO - User botapcode created and added to Remote Desktop Users by chat_id 6433666806
+2025-04-30 22:50:35,852 - INFO - User hutao approved by admin 6528824512
+2025-04-30 22:50:36,443 - INFO - User botapcode approved by admin 6528824512
+2025-04-30 22:52:35,013 - ERROR - Error creating user zxczxczxcacasc: Command '['net', 'user', 'zxczxczxcacasc', 'zxczxczxAcxzzczx123@', '/add']' returned non-zero exit status 2.
+2025-04-30 22:52:35,147 - INFO - User zxczxczxcacasc created and added to Remote Desktop Users by chat_id 6946329654
+2025-04-30 22:52:35,961 - INFO - User zxczxczxcacasc approved by admin 6528824512
+2025-04-30 22:57:35,419 - INFO - User 7955806553 started request for new account
+2025-04-30 23:00:20,291 - WARNING - BOT_TOKEN not set, using default token
+2025-04-30 23:00:22,868 - INFO - User 7955806553 started request for new account
+2025-04-30 23:00:44,381 - INFO - User MinhDuc created and added to Remote Desktop Users by chat_id 7955806553
+2025-04-30 23:00:45,241 - INFO - User MinhDuc approved by admin 6528824512
+2025-04-30 23:14:21,397 - WARNING - BOT_TOKEN not set, using default token
+2025-04-30 23:14:25,120 - INFO - User 6838145376 started request for new account
+2025-04-30 23:14:25,742 - INFO - User 7720871021 started request for new account
+2025-04-30 23:16:40,728 - INFO - User 1064615420 started request for new account
+2025-04-30 23:16:54,613 - INFO - User Vietquang99 created and added to Remote Desktop Users by chat_id 1064615420
+2025-04-30 23:16:55,439 - INFO - User Vietquang99 approved by admin 6528824512
+2025-04-30 23:19:35,920 - INFO - User 7720871021 started request for new account
+2025-04-30 23:22:35,236 - WARNING - BOT_TOKEN not set, using default token
+2025-04-30 23:24:15,557 - INFO - User 6679155454 started request for new account
+2025-04-30 23:25:18,948 - INFO - User vps10cfp created and added to Remote Desktop Users by chat_id 7720871021
+2025-04-30 23:25:19,729 - INFO - User vps10cfp approved by admin 6528824512
+2025-04-30 23:25:41,687 - INFO - User 6679155454 started request for new account
+2025-04-30 23:35:58,378 - WARNING - BOT_TOKEN not set, using default token
+2025-04-30 23:36:12,737 - ERROR - Error creating user duyzoz282010: Command '['net', 'user', 'duyzoz282010', '@#Duyzoz282010#@', '/add']' returned non-zero exit status 2.
+2025-04-30 23:36:12,900 - INFO - User duyzoz282010 created and added to Remote Desktop Users by chat_id 6679155454
+2025-04-30 23:36:13,576 - WARNING - Attempt to create existing user duyzoz282010 by chat_id 6679155454
+2025-04-30 23:36:13,987 - ERROR - Threaded polling exception: A request to the Telegram API was unsuccessful. Error code: 400. Description: Bad Request: message is not modified: specified new message content and reply markup are exactly the same as a current content and reply markup of the message
+2025-04-30 23:36:13,988 - ERROR - Exception traceback:
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\__init__.py", line 1235, in __threaded_polling
+    self.worker_pool.raise_exceptions()
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\util.py", line 150, in raise_exceptions
+    raise self.exception_info
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\util.py", line 93, in run
+    task(*args, **kwargs)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\__init__.py", line 9233, in _run_middlewares_and_handler
+    result = handler['function'](message)
+  File "C:\Users\Admin\Desktop\RDPWrap-master\script py reg vps\script py reg vps\script py reg vps\bot.py", line 958, in callback_query
+    bot.edit_message_text(
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\__init__.py", line 4974, in edit_message_text
+    result = apihelper.edit_message_text(
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\apihelper.py", line 1507, in edit_message_text
+    return _make_request(token, method_url, params=payload, method='post')
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\apihelper.py", line 168, in _make_request
+    json_result = _check_result(method_name, result)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\apihelper.py", line 195, in _check_result
+    raise ApiTelegramException(method_name, result, result_json)
+telebot.apihelper.ApiTelegramException: A request to the Telegram API was unsuccessful. Error code: 400. Description: Bad Request: message is not modified: specified new message content and reply markup are exactly the same as a current content and reply markup of the message
+
+2025-04-30 23:36:14,332 - INFO - Saved action: Account Created by duyzoz282010 (chat_id: 6679155454, IP: Không xác \u0111\u1ecbnh)
+2025-04-30 23:36:14,740 - INFO - Sent action notification to admins for duyzoz282010: Account Created
+2025-04-30 23:36:14,740 - INFO - User duyzoz282010 approved by admin 6528824512
+2025-04-30 23:36:33,080 - INFO - Warning sent to user duyzoz282010 by admin 6528824512
+2025-04-30 23:37:03,997 - INFO - User 6206913849 started request for new account
+2025-04-30 23:37:17,949 - INFO - User Admincucu created and added to Remote Desktop Users by chat_id 6206913849
+2025-04-30 23:37:19,738 - INFO - Saved action: Account Created by Admincucu (chat_id: 6206913849, IP: Không xác \u0111\u1ecbnh)
+2025-04-30 23:37:20,162 - INFO - Sent action notification to admins for Admincucu: Account Created
+2025-04-30 23:37:20,162 - INFO - User Admincucu approved by admin 6528824512
+2025-04-30 23:37:28,331 - INFO - Warning sent to user Admincucu by admin 6528824512
+2025-04-30 23:42:26,739 - INFO - User 6946329654 started request for new account
+2025-04-30 23:42:57,956 - INFO - User cxzcxzcc rejected by admin 6528824512
+2025-04-30 23:56:11,153 - INFO - User 1708514482 started request for new account
+2025-04-30 23:58:47,574 - INFO - User Soicodoc1 created and added to Remote Desktop Users by chat_id 1708514482
+2025-04-30 23:58:48,517 - INFO - Saved action: Account Created by Soicodoc1 (chat_id: 1708514482, IP: Không xác \u0111\u1ecbnh)
+2025-04-30 23:58:48,964 - INFO - Sent action notification to admins for Soicodoc1: Account Created
+2025-04-30 23:58:48,964 - INFO - User Soicodoc1 approved by admin 6528824512
+2025-05-01 00:21:29,563 - WARNING - BOT_TOKEN not set, using default token
+2025-05-01 00:21:46,932 - INFO - User 6872893403 started request for new account
+2025-05-01 00:26:41,106 - INFO - User 6803710776 started request for new account
+2025-05-01 00:32:10,893 - WARNING - BOT_TOKEN not set, using default token
+2025-05-01 00:32:10,893 - WARNING - GEMINI_API_KEY not set, using default key
+2025-05-01 00:32:13,886 - INFO - User 7720871021 started request for new account
+2025-05-01 00:33:45,227 - INFO - User vinh912c created and added to Remote Desktop Users by chat_id 7720871021
+2025-05-01 00:33:46,262 - INFO - Saved action: Account Created by vinh912c (chat_id: 7720871021, IP: Không xác \u0111\u1ecbnh)
+2025-05-01 00:33:46,677 - INFO - Sent action notification to admins for vinh912c: Account Created
+2025-05-01 00:33:46,677 - INFO - User vinh912c approved by admin 6528824512
+2025-05-01 00:33:59,787 - ERROR - Error creating user Admin123: Command '['net', 'user', 'Admin123', 'Adniin123@', '/add']' returned non-zero exit status 2.
+2025-05-01 00:34:01,664 - WARNING - Attempt to create existing user furina4800 by chat_id 5380089787
+2025-05-01 00:34:05,946 - INFO - User adminhacking created and added to Remote Desktop Users by chat_id 6643432226
+2025-05-01 00:34:06,762 - INFO - Saved action: Account Created by adminhacking (chat_id: 6643432226, IP: Không xác \u0111\u1ecbnh)
+2025-05-01 00:34:07,196 - INFO - Sent action notification to admins for adminhacking: Account Created
+2025-05-01 00:34:07,196 - INFO - User adminhacking approved by admin 6528824512
+2025-05-01 00:36:20,985 - INFO - User 6206913849 started request for new account
+2025-05-01 00:39:41,054 - INFO - User 6872893403 started request for new account
+2025-05-01 00:41:55,911 - INFO - User aedff created and added to Remote Desktop Users by chat_id 6872893403
+2025-05-01 00:41:57,002 - INFO - Saved action: Account Created by aedff (chat_id: 6872893403, IP: Không xác \u0111\u1ecbnh)
+2025-05-01 00:41:57,664 - INFO - Sent action notification to admins for aedff: Account Created
+2025-05-01 00:41:57,664 - INFO - User aedff approved by admin 6528824512
+2025-05-01 00:52:12,392 - WARNING - BOT_TOKEN not set, using default token
+2025-05-01 00:52:12,393 - WARNING - GEMINI_API_KEY not set, using default key
+2025-05-01 00:52:37,477 - ERROR - Error deleting account concuxink: Command '['net', 'user', 'concuxink', '/delete']' returned non-zero exit status 2.
+2025-05-01 00:52:37,505 - ERROR - Error deleting account concuheoua: Command '['net', 'user', 'concuheoua', '/delete']' returned non-zero exit status 2.
+2025-05-01 00:52:37,541 - INFO - Deleted account concuhuhu for chat_id 6206913849
+2025-05-01 00:52:37,570 - INFO - Deleted account Hana for chat_id 6320140945
+2025-05-01 00:52:37,602 - INFO - Deleted account furina4800 for chat_id 5380089787
+2025-05-01 00:52:37,634 - INFO - Deleted account admin123 for chat_id 6803710776
+2025-05-01 00:52:37,667 - INFO - Deleted account Freevatly for chat_id 6528824512
+2025-05-01 00:52:37,703 - INFO - Deleted account hzzmonet2006 for chat_id 5523842976
+2025-05-01 00:52:37,739 - INFO - Deleted account ccxzczxcz for chat_id 6946329654
+2025-05-01 00:52:37,775 - INFO - Deleted account ducgahd1102 for chat_id 5641725404
+2025-05-01 00:52:37,810 - INFO - Deleted account yutymc2011 for chat_id 6634675427
+2025-05-01 00:52:37,843 - INFO - Deleted account Yeuemthao for chat_id 6404791712
+2025-05-01 00:52:37,876 - INFO - Deleted account qhuydzaicuto for chat_id 5746258877
+2025-05-01 00:52:37,908 - INFO - Deleted account DemoHellllllllo for chat_id 6142905379
+2025-05-01 00:52:37,939 - INFO - Deleted account kha for chat_id 6387408488
+2025-05-01 00:52:37,973 - INFO - Deleted account Khanhduyduy for chat_id 5127142933
+2025-05-01 00:52:38,006 - INFO - Deleted account treogameonline for chat_id 6643432226
+2025-05-01 00:52:38,038 - INFO - Deleted account xduyhoangg for chat_id 1826639867
+2025-05-01 00:52:38,071 - INFO - Deleted account hutao for chat_id 7416972310
+2025-05-01 00:52:38,103 - INFO - Deleted account botapcode for chat_id 6433666806
+2025-05-01 00:52:38,135 - INFO - Deleted account zxczxczxcacasc for chat_id 6946329654
+2025-05-01 00:52:38,166 - INFO - Deleted account MinhDuc for chat_id 7955806553
+2025-05-01 00:52:38,197 - INFO - Deleted account Vietquang99 for chat_id 1064615420
+2025-05-01 00:52:38,228 - INFO - Deleted account vps10cfp for chat_id 7720871021
+2025-05-01 00:52:38,260 - INFO - Deleted account duyzoz282010 for chat_id 6679155454
+2025-05-01 00:52:38,291 - INFO - Deleted account Admincucu for chat_id 6206913849
+2025-05-01 00:52:38,323 - INFO - Deleted account Soicodoc1 for chat_id 1708514482
+2025-05-01 00:52:38,354 - INFO - Deleted account vinh912c for chat_id 7720871021
+2025-05-01 00:52:38,385 - INFO - Deleted account adminhacking for chat_id 6643432226
+2025-05-01 00:52:38,414 - INFO - Deleted account aedff for chat_id 6872893403
+2025-05-01 00:52:39,273 - INFO - All user accounts deleted by admin 6528824512
+2025-05-01 01:13:24,523 - WARNING - BOT_TOKEN not set, using default token
+2025-05-01 01:13:24,523 - WARNING - GEMINI_API_KEY not set, using default key
+2025-05-01 01:13:24,838 - ERROR - Error creating admin account: Command '['net', 'user', 'admin', 'ducvps1@', '/add']' returned non-zero exit status 2.
+2025-05-01 01:14:25,151 - WARNING - BOT_TOKEN not set, using default token
+2025-05-01 01:14:25,151 - WARNING - GEMINI_API_KEY not set, using default key
+2025-05-01 01:14:25,212 - ERROR - Error creating admin account: Command '['net', 'user', 'admin', 'ducvps1@', '/add']' returned non-zero exit status 2.
+2025-05-01 01:16:55,776 - WARNING - BOT_TOKEN not set, using default token
+2025-05-01 01:16:55,776 - WARNING - GEMINI_API_KEY not set, using default key
+2025-05-01 01:16:55,836 - ERROR - Error creating admin account: Command '['net', 'user', 'admin', 'ducvps1@', '/add']' returned non-zero exit status 2.
+2025-05-01 01:17:21,030 - WARNING - BOT_TOKEN not set, using default token
+2025-05-01 01:17:21,090 - ERROR - Error creating admin account: Command '['net', 'user', 'admin', 'ducvps1@', '/add']' returned non-zero exit status 2.
+2025-05-01 01:18:13,390 - WARNING - BOT_TOKEN not set, using default token
+2025-05-01 01:18:13,455 - ERROR - Error creating admin account: Command '['net', 'user', 'admin', 'ducvps1@', '/add']' returned non-zero exit status 2.
+2025-05-01 01:19:06,170 - WARNING - BOT_TOKEN not set, using default token
+2025-05-01 01:19:06,230 - ERROR - Error creating admin account: Command '['net', 'user', 'admin', 'ducvps1@', '/add']' returned non-zero exit status 2.
+2025-05-01 01:20:02,657 - WARNING - BOT_TOKEN not set, using default token
+2025-05-01 01:20:02,718 - ERROR - Error creating admin account: Command '['net', 'user', 'admin', 'ducvps1@', '/add']' returned non-zero exit status 2.
+2025-05-01 01:20:56,142 - INFO - User 6206913849 started request for new account
+2025-05-01 01:21:30,649 - INFO - User 6206913849 started request for new account
+2025-05-01 01:22:06,999 - ERROR - Error creating user ADmin: Command '['net', 'user', 'ADmin', 'ADmin123@', '/add']' returned non-zero exit status 2.
+2025-05-01 01:22:06,999 - ERROR - Error creating user ADmin: Command '['net', 'user', 'ADmin', 'ADmin123@', '/add']' returned non-zero exit status 2.
+2025-05-01 01:22:07,600 - ERROR - Threaded polling exception: A request to the Telegram API was unsuccessful. Error code: 400. Description: Bad Request: message is not modified: specified new message content and reply markup are exactly the same as a current content and reply markup of the message
+2025-05-01 01:22:07,601 - ERROR - Exception traceback:
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\__init__.py", line 1235, in __threaded_polling
+    self.worker_pool.raise_exceptions()
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\util.py", line 150, in raise_exceptions
+    raise self.exception_info
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\util.py", line 93, in run
+    task(*args, **kwargs)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\__init__.py", line 9233, in _run_middlewares_and_handler
+    result = handler['function'](message)
+  File "C:\Users\Admin\Desktop\RDPWrap-master\RDPWrap-master\script py reg vps\script py reg vps\script py reg vps\bot.py", line 958, in callback_query
+    bot.edit_message_text(
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\__init__.py", line 4974, in edit_message_text
+    result = apihelper.edit_message_text(
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\apihelper.py", line 1507, in edit_message_text
+    return _make_request(token, method_url, params=payload, method='post')
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\apihelper.py", line 168, in _make_request
+    json_result = _check_result(method_name, result)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\apihelper.py", line 195, in _check_result
+    raise ApiTelegramException(method_name, result, result_json)
+telebot.apihelper.ApiTelegramException: A request to the Telegram API was unsuccessful. Error code: 400. Description: Bad Request: message is not modified: specified new message content and reply markup are exactly the same as a current content and reply markup of the message
+
+2025-05-01 01:22:24,933 - INFO - User 6206913849 started request for new account
+2025-05-01 01:22:26,307 - INFO - User 5563246775 started request for new account
+2025-05-01 01:22:38,199 - INFO - User Adminhhhuh created and added to Remote Desktop Users by chat_id 6206913849
+2025-05-01 01:22:39,206 - INFO - Saved action: Account Created by Adminhhhuh (chat_id: 6206913849, IP: Không xác \u0111\u1ecbnh)
+2025-05-01 01:22:39,587 - INFO - Sent action notification to admins for Adminhhhuh: Account Created
+2025-05-01 01:22:39,587 - INFO - User Adminhhhuh approved by admin 6528824512
+2025-05-01 01:49:50,678 - INFO - User 5946756664 started request for new account
+2025-05-01 01:57:33,244 - INFO - User 2005578809 started request for new account
+2025-05-01 01:58:37,108 - INFO - User levanquochaha rejected by admin 6528824512
+2025-05-01 01:58:37,973 - INFO - User ngpahn rejected by admin 6528824512
+2025-05-01 01:58:39,097 - INFO - User namapplevn rejected by admin 6528824512
+2025-05-01 02:05:15,332 - ERROR - Bot crashed: HTTPSConnectionPool(host='api.telegram.org', port=443): Read timed out. (read timeout=60)
+2025-05-01 10:21:47,051 - WARNING - BOT_TOKEN not set, using default token
+2025-05-01 10:21:47,366 - ERROR - Error creating admin account: Command '['net', 'user', 'admin', 'ducvps1@', '/add']' returned non-zero exit status 2.
+2025-05-01 10:21:56,828 - INFO - User 6528824512 started request for new account
+2025-05-01 10:22:16,819 - INFO - User Adminhehe created and added to Remote Desktop Users by chat_id 6528824512
+2025-05-01 10:22:16,827 - WARNING - Attempt to create existing user Adminhehe by chat_id 6528824512
+2025-05-01 10:22:18,459 - INFO - Saved action: Account Created by Adminhehe (chat_id: 6528824512, IP: Không xác \u0111\u1ecbnh)
+2025-05-01 10:22:18,920 - INFO - Sent action notification to admins for Adminhehe: Account Created
+2025-05-01 10:22:18,920 - INFO - User Adminhehe approved by admin 6528824512
+2025-05-01 10:30:18,252 - ERROR - Error checking group membership: A request to the Telegram API was unsuccessful. Error code: 400. Description: Bad Request: invalid user_id specified
+2025-05-01 10:30:33,572 - INFO - User 5749956780 started request for new account
+2025-05-01 10:36:42,384 - INFO - User 6926655784 started request for new account
+2025-05-01 10:53:35,086 - INFO - User 6447744159 started request for new account
+2025-05-01 10:56:49,722 - INFO - User 6192814574 started request for new account
+2025-05-01 11:08:38,155 - INFO - User 6455371405 started request for new account
+2025-05-01 11:13:45,682 - INFO - User 6819950565 started request for new account
+2025-05-01 11:17:28,817 - INFO - User 6320140945 started request for new account
+2025-05-01 11:20:00,217 - INFO - User 6121173596 started request for new account
+2025-05-01 11:21:09,962 - INFO - User Hyperion created and added to Remote Desktop Users by chat_id 6819950565
+2025-05-01 11:21:11,161 - INFO - Saved action: Account Created by Hyperion (chat_id: 6819950565, IP: Không xác \u0111\u1ecbnh)
+2025-05-01 11:21:11,619 - INFO - Sent action notification to admins for Hyperion: Account Created
+2025-05-01 11:21:11,619 - INFO - User Hyperion approved by admin 6528824512
+2025-05-01 11:21:50,518 - ERROR - Error checking group membership: A request to the Telegram API was unsuccessful. Error code: 400. Description: Bad Request: invalid user_id specified
+2025-05-01 11:21:56,786 - ERROR - Error checking group membership: A request to the Telegram API was unsuccessful. Error code: 400. Description: Bad Request: invalid user_id specified
+2025-05-01 11:21:57,783 - ERROR - Error checking group membership: A request to the Telegram API was unsuccessful. Error code: 400. Description: Bad Request: invalid user_id specified
+2025-05-01 11:21:58,927 - ERROR - Error checking group membership: A request to the Telegram API was unsuccessful. Error code: 400. Description: Bad Request: invalid user_id specified
+2025-05-01 11:22:42,942 - INFO - User 7082294244 started request for new account
+2025-05-01 11:25:33,806 - INFO - User tdat08 created and added to Remote Desktop Users by chat_id 7082294244
+2025-05-01 11:25:35,119 - INFO - Saved action: Account Created by tdat08 (chat_id: 7082294244, IP: Không xác \u0111\u1ecbnh)
+2025-05-01 11:25:35,579 - INFO - Sent action notification to admins for tdat08: Account Created
+2025-05-01 11:25:35,579 - INFO - User tdat08 approved by admin 6528824512
+2025-05-01 11:27:37,171 - INFO - User 6819950565 requested VPS reboot for Hyperion
+2025-05-01 11:34:12,128 - INFO - User 7005729597 started request for new account
+2025-05-01 11:43:14,420 - INFO - User 5380089787 started request for new account
+2025-05-01 11:45:26,911 - INFO - User 7314947501 started request for new account
+2025-05-01 11:45:59,703 - INFO - User 5523842976 started request for new account
+2025-05-01 12:06:09,757 - INFO - User 6643432226 started request for new account
+2025-05-01 12:07:07,027 - INFO - User 6643432226 started request for new account
+2025-05-01 12:07:48,776 - INFO - User 6643432226 started request for new account
+2025-05-01 12:12:25,361 - ERROR - Error checking group membership: HTTPSConnectionPool(host='api.telegram.org', port=443): Read timed out. (read timeout=15)
+2025-05-01 12:12:40,749 - ERROR - Bot crashed: HTTPSConnectionPool(host='api.telegram.org', port=443): Read timed out. (read timeout=15)
+2025-05-01 12:15:21,741 - ERROR - Threaded polling exception: A request to the Telegram API was unsuccessful. Error code: 409. Description: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2025-05-01 12:15:21,743 - ERROR - Exception traceback:
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\urllib3\connectionpool.py", line 464, in _make_request
+    self._validate_conn(conn)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\urllib3\connectionpool.py", line 1093, in _validate_conn
+    conn.connect()
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\urllib3\connection.py", line 741, in connect
+    sock_and_verified = _ssl_wrap_socket_and_match_hostname(
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\urllib3\connection.py", line 920, in _ssl_wrap_socket_and_match_hostname
+    ssl_sock = ssl_wrap_socket(
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\urllib3\util\ssl_.py", line 480, in ssl_wrap_socket
+    ssl_sock = _ssl_wrap_socket_impl(sock, context, tls_in_tls, server_hostname)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\urllib3\util\ssl_.py", line 524, in _ssl_wrap_socket_impl
+    return ssl_context.wrap_socket(sock, server_hostname=server_hostname)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\ssl.py", line 512, in wrap_socket
+    return self.sslsocket_class._create(
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\ssl.py", line 1070, in _create
+    self.do_handshake()
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\ssl.py", line 1341, in do_handshake
+    self._sslobj.do_handshake()
+TimeoutError: _ssl.c:980: The handshake operation timed out
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\requests\adapters.py", line 667, in send
+    resp = conn.urlopen(
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\urllib3\connectionpool.py", line 841, in urlopen
+    retries = retries.increment(
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\urllib3\util\retry.py", line 474, in increment
+    raise reraise(type(error), error, _stacktrace)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\urllib3\util\util.py", line 39, in reraise
+    raise value
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\urllib3\connectionpool.py", line 787, in urlopen
+    response = self._make_request(
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\urllib3\connectionpool.py", line 488, in _make_request
+    raise new_e
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\urllib3\connectionpool.py", line 466, in _make_request
+    self._raise_timeout(err=e, url=url, timeout_value=conn.timeout)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\urllib3\connectionpool.py", line 367, in _raise_timeout
+    raise ReadTimeoutError(
+urllib3.exceptions.ReadTimeoutError: HTTPSConnectionPool(host='api.telegram.org', port=443): Read timed out. (read timeout=15)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Admin\Desktop\script py reg vps\bot.py", line 1141, in <module>
+    bot.polling(none_stop=True, interval=0, timeout=60)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\__init__.py", line 1198, in polling
+    self.__threaded_polling(non_stop=non_stop, interval=interval, timeout=timeout, long_polling_timeout=long_polling_timeout,
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\__init__.py", line 1273, in __threaded_polling
+    raise e
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\__init__.py", line 1235, in __threaded_polling
+    self.worker_pool.raise_exceptions()
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\util.py", line 150, in raise_exceptions
+    raise self.exception_info
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\util.py", line 93, in run
+    task(*args, **kwargs)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\__init__.py", line 9233, in _run_middlewares_and_handler
+    result = handler['function'](message)
+  File "C:\Users\Admin\Desktop\script py reg vps\bot.py", line 546, in start
+    bot.reply_to(message, LANGUAGES[lang]['welcome'] + "\n" +
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\__init__.py", line 5949, in reply_to
+    return self.send_message(message.chat.id, text, reply_parameters=reply_parameters, **kwargs)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\__init__.py", line 1800, in send_message
+    apihelper.send_message(
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\apihelper.py", line 275, in send_message
+    return _make_request(token, method_url, params=payload, method='post')
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\apihelper.py", line 162, in _make_request
+    result = _get_req_session().request(
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\requests\sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\requests\sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\requests\adapters.py", line 713, in send
+    raise ReadTimeout(e, request=request)
+requests.exceptions.ReadTimeout: HTTPSConnectionPool(host='api.telegram.org', port=443): Read timed out. (read timeout=15)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\__init__.py", line 1234, in __threaded_polling
+    polling_thread.raise_exceptions()
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\util.py", line 111, in raise_exceptions
+    raise self.exception_info
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\util.py", line 93, in run
+    task(*args, **kwargs)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\__init__.py", line 688, in __retrieve_updates
+    updates = self.get_updates(offset=(self.last_update_id + 1),
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\__init__.py", line 660, in get_updates
+    json_updates = apihelper.get_updates(
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\apihelper.py", line 332, in get_updates
+    return _make_request(token, method_url, params=payload)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\apihelper.py", line 168, in _make_request
+    json_result = _check_result(method_name, result)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\apihelper.py", line 195, in _check_result
+    raise ApiTelegramException(method_name, result, result_json)
+telebot.apihelper.ApiTelegramException: A request to the Telegram API was unsuccessful. Error code: 409. Description: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+
+2025-05-01 12:15:30,636 - ERROR - Threaded polling exception: A request to the Telegram API was unsuccessful. Error code: 409. Description: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2025-05-01 12:15:30,639 - ERROR - Exception traceback:
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\urllib3\connectionpool.py", line 464, in _make_request
+    self._validate_conn(conn)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\urllib3\connectionpool.py", line 1093, in _validate_conn
+    conn.connect()
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\urllib3\connection.py", line 741, in connect
+    sock_and_verified = _ssl_wrap_socket_and_match_hostname(
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\urllib3\connection.py", line 920, in _ssl_wrap_socket_and_match_hostname
+    ssl_sock = ssl_wrap_socket(
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\urllib3\util\ssl_.py", line 480, in ssl_wrap_socket
+    ssl_sock = _ssl_wrap_socket_impl(sock, context, tls_in_tls, server_hostname)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\urllib3\util\ssl_.py", line 524, in _ssl_wrap_socket_impl
+    return ssl_context.wrap_socket(sock, server_hostname=server_hostname)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\ssl.py", line 512, in wrap_socket
+    return self.sslsocket_class._create(
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\ssl.py", line 1070, in _create
+    self.do_handshake()
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\ssl.py", line 1341, in do_handshake
+    self._sslobj.do_handshake()
+TimeoutError: _ssl.c:980: The handshake operation timed out
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\requests\adapters.py", line 667, in send
+    resp = conn.urlopen(
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\urllib3\connectionpool.py", line 841, in urlopen
+    retries = retries.increment(
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\urllib3\util\retry.py", line 474, in increment
+    raise reraise(type(error), error, _stacktrace)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\urllib3\util\util.py", line 39, in reraise
+    raise value
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\urllib3\connectionpool.py", line 787, in urlopen
+    response = self._make_request(
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\urllib3\connectionpool.py", line 488, in _make_request
+    raise new_e
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\urllib3\connectionpool.py", line 466, in _make_request
+    self._raise_timeout(err=e, url=url, timeout_value=conn.timeout)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\urllib3\connectionpool.py", line 367, in _raise_timeout
+    raise ReadTimeoutError(
+urllib3.exceptions.ReadTimeoutError: HTTPSConnectionPool(host='api.telegram.org', port=443): Read timed out. (read timeout=15)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Admin\Desktop\script py reg vps\bot.py", line 1141, in <module>
+    bot.polling(none_stop=True, interval=0, timeout=60)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\__init__.py", line 1198, in polling
+    self.__threaded_polling(non_stop=non_stop, interval=interval, timeout=timeout, long_polling_timeout=long_polling_timeout,
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\__init__.py", line 1273, in __threaded_polling
+    raise e
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\__init__.py", line 1235, in __threaded_polling
+    self.worker_pool.raise_exceptions()
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\util.py", line 150, in raise_exceptions
+    raise self.exception_info
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\util.py", line 93, in run
+    task(*args, **kwargs)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\__init__.py", line 9233, in _run_middlewares_and_handler
+    result = handler['function'](message)
+  File "C:\Users\Admin\Desktop\script py reg vps\bot.py", line 546, in start
+    bot.reply_to(message, LANGUAGES[lang]['welcome'] + "\n" +
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\__init__.py", line 5949, in reply_to
+    return self.send_message(message.chat.id, text, reply_parameters=reply_parameters, **kwargs)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\__init__.py", line 1800, in send_message
+    apihelper.send_message(
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\apihelper.py", line 275, in send_message
+    return _make_request(token, method_url, params=payload, method='post')
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\apihelper.py", line 162, in _make_request
+    result = _get_req_session().request(
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\requests\sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\requests\sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\requests\adapters.py", line 713, in send
+    raise ReadTimeout(e, request=request)
+requests.exceptions.ReadTimeout: HTTPSConnectionPool(host='api.telegram.org', port=443): Read timed out. (read timeout=15)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\__init__.py", line 1234, in __threaded_polling
+    polling_thread.raise_exceptions()
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\util.py", line 111, in raise_exceptions
+    raise self.exception_info
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\util.py", line 93, in run
+    task(*args, **kwargs)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\__init__.py", line 688, in __retrieve_updates
+    updates = self.get_updates(offset=(self.last_update_id + 1),
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\__init__.py", line 660, in get_updates
+    json_updates = apihelper.get_updates(
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\apihelper.py", line 332, in get_updates
+    return _make_request(token, method_url, params=payload)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\apihelper.py", line 168, in _make_request
+    json_result = _check_result(method_name, result)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\apihelper.py", line 195, in _check_result
+    raise ApiTelegramException(method_name, result, result_json)
+telebot.apihelper.ApiTelegramException: A request to the Telegram API was unsuccessful. Error code: 409. Description: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+
+2025-05-01 12:15:52,145 - ERROR - Threaded polling exception: A request to the Telegram API was unsuccessful. Error code: 409. Description: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2025-05-01 12:15:52,146 - ERROR - Exception traceback:
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\urllib3\connectionpool.py", line 464, in _make_request
+    self._validate_conn(conn)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\urllib3\connectionpool.py", line 1093, in _validate_conn
+    conn.connect()
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\urllib3\connection.py", line 741, in connect
+    sock_and_verified = _ssl_wrap_socket_and_match_hostname(
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\urllib3\connection.py", line 920, in _ssl_wrap_socket_and_match_hostname
+    ssl_sock = ssl_wrap_socket(
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\urllib3\util\ssl_.py", line 480, in ssl_wrap_socket
+    ssl_sock = _ssl_wrap_socket_impl(sock, context, tls_in_tls, server_hostname)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\urllib3\util\ssl_.py", line 524, in _ssl_wrap_socket_impl
+    return ssl_context.wrap_socket(sock, server_hostname=server_hostname)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\ssl.py", line 512, in wrap_socket
+    return self.sslsocket_class._create(
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\ssl.py", line 1070, in _create
+    self.do_handshake()
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\ssl.py", line 1341, in do_handshake
+    self._sslobj.do_handshake()
+TimeoutError: _ssl.c:980: The handshake operation timed out
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\requests\adapters.py", line 667, in send
+    resp = conn.urlopen(
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\urllib3\connectionpool.py", line 841, in urlopen
+    retries = retries.increment(
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\urllib3\util\retry.py", line 474, in increment
+    raise reraise(type(error), error, _stacktrace)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\urllib3\util\util.py", line 39, in reraise
+    raise value
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\urllib3\connectionpool.py", line 787, in urlopen
+    response = self._make_request(
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\urllib3\connectionpool.py", line 488, in _make_request
+    raise new_e
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\urllib3\connectionpool.py", line 466, in _make_request
+    self._raise_timeout(err=e, url=url, timeout_value=conn.timeout)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\urllib3\connectionpool.py", line 367, in _raise_timeout
+    raise ReadTimeoutError(
+urllib3.exceptions.ReadTimeoutError: HTTPSConnectionPool(host='api.telegram.org', port=443): Read timed out. (read timeout=15)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Admin\Desktop\script py reg vps\bot.py", line 1141, in <module>
+    bot.polling(none_stop=True, interval=0, timeout=60)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\__init__.py", line 1198, in polling
+    self.__threaded_polling(non_stop=non_stop, interval=interval, timeout=timeout, long_polling_timeout=long_polling_timeout,
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\__init__.py", line 1273, in __threaded_polling
+    raise e
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\__init__.py", line 1235, in __threaded_polling
+    self.worker_pool.raise_exceptions()
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\util.py", line 150, in raise_exceptions
+    raise self.exception_info
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\util.py", line 93, in run
+    task(*args, **kwargs)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\__init__.py", line 9233, in _run_middlewares_and_handler
+    result = handler['function'](message)
+  File "C:\Users\Admin\Desktop\script py reg vps\bot.py", line 546, in start
+    bot.reply_to(message, LANGUAGES[lang]['welcome'] + "\n" +
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\__init__.py", line 5949, in reply_to
+    return self.send_message(message.chat.id, text, reply_parameters=reply_parameters, **kwargs)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\__init__.py", line 1800, in send_message
+    apihelper.send_message(
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\apihelper.py", line 275, in send_message
+    return _make_request(token, method_url, params=payload, method='post')
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\apihelper.py", line 162, in _make_request
+    result = _get_req_session().request(
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\requests\sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\requests\sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\requests\adapters.py", line 713, in send
+    raise ReadTimeout(e, request=request)
+requests.exceptions.ReadTimeout: HTTPSConnectionPool(host='api.telegram.org', port=443): Read timed out. (read timeout=15)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\__init__.py", line 1234, in __threaded_polling
+    polling_thread.raise_exceptions()
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\util.py", line 111, in raise_exceptions
+    raise self.exception_info
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\util.py", line 93, in run
+    task(*args, **kwargs)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\__init__.py", line 688, in __retrieve_updates
+    updates = self.get_updates(offset=(self.last_update_id + 1),
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\__init__.py", line 660, in get_updates
+    json_updates = apihelper.get_updates(
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\apihelper.py", line 332, in get_updates
+    return _make_request(token, method_url, params=payload)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\apihelper.py", line 168, in _make_request
+    json_result = _check_result(method_name, result)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\apihelper.py", line 195, in _check_result
+    raise ApiTelegramException(method_name, result, result_json)
+telebot.apihelper.ApiTelegramException: A request to the Telegram API was unsuccessful. Error code: 409. Description: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+
+2025-05-01 12:15:56,935 - ERROR - Threaded polling exception: A request to the Telegram API was unsuccessful. Error code: 409. Description: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2025-05-01 12:15:56,937 - ERROR - Exception traceback:
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\urllib3\connectionpool.py", line 464, in _make_request
+    self._validate_conn(conn)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\urllib3\connectionpool.py", line 1093, in _validate_conn
+    conn.connect()
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\urllib3\connection.py", line 741, in connect
+    sock_and_verified = _ssl_wrap_socket_and_match_hostname(
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\urllib3\connection.py", line 920, in _ssl_wrap_socket_and_match_hostname
+    ssl_sock = ssl_wrap_socket(
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\urllib3\util\ssl_.py", line 480, in ssl_wrap_socket
+    ssl_sock = _ssl_wrap_socket_impl(sock, context, tls_in_tls, server_hostname)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\urllib3\util\ssl_.py", line 524, in _ssl_wrap_socket_impl
+    return ssl_context.wrap_socket(sock, server_hostname=server_hostname)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\ssl.py", line 512, in wrap_socket
+    return self.sslsocket_class._create(
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\ssl.py", line 1070, in _create
+    self.do_handshake()
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\ssl.py", line 1341, in do_handshake
+    self._sslobj.do_handshake()
+TimeoutError: _ssl.c:980: The handshake operation timed out
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\requests\adapters.py", line 667, in send
+    resp = conn.urlopen(
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\urllib3\connectionpool.py", line 841, in urlopen
+    retries = retries.increment(
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\urllib3\util\retry.py", line 474, in increment
+    raise reraise(type(error), error, _stacktrace)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\urllib3\util\util.py", line 39, in reraise
+    raise value
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\urllib3\connectionpool.py", line 787, in urlopen
+    response = self._make_request(
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\urllib3\connectionpool.py", line 488, in _make_request
+    raise new_e
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\urllib3\connectionpool.py", line 466, in _make_request
+    self._raise_timeout(err=e, url=url, timeout_value=conn.timeout)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\urllib3\connectionpool.py", line 367, in _raise_timeout
+    raise ReadTimeoutError(
+urllib3.exceptions.ReadTimeoutError: HTTPSConnectionPool(host='api.telegram.org', port=443): Read timed out. (read timeout=15)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Admin\Desktop\script py reg vps\bot.py", line 1141, in <module>
+    bot.polling(none_stop=True, interval=0, timeout=60)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\__init__.py", line 1198, in polling
+    self.__threaded_polling(non_stop=non_stop, interval=interval, timeout=timeout, long_polling_timeout=long_polling_timeout,
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\__init__.py", line 1273, in __threaded_polling
+    raise e
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\__init__.py", line 1235, in __threaded_polling
+    self.worker_pool.raise_exceptions()
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\util.py", line 150, in raise_exceptions
+    raise self.exception_info
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\util.py", line 93, in run
+    task(*args, **kwargs)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\__init__.py", line 9233, in _run_middlewares_and_handler
+    result = handler['function'](message)
+  File "C:\Users\Admin\Desktop\script py reg vps\bot.py", line 546, in start
+    bot.reply_to(message, LANGUAGES[lang]['welcome'] + "\n" +
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\__init__.py", line 5949, in reply_to
+    return self.send_message(message.chat.id, text, reply_parameters=reply_parameters, **kwargs)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\__init__.py", line 1800, in send_message
+    apihelper.send_message(
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\apihelper.py", line 275, in send_message
+    return _make_request(token, method_url, params=payload, method='post')
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\apihelper.py", line 162, in _make_request
+    result = _get_req_session().request(
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\requests\sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\requests\sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\requests\adapters.py", line 713, in send
+    raise ReadTimeout(e, request=request)
+requests.exceptions.ReadTimeout: HTTPSConnectionPool(host='api.telegram.org', port=443): Read timed out. (read timeout=15)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\__init__.py", line 1234, in __threaded_polling
+    polling_thread.raise_exceptions()
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\util.py", line 111, in raise_exceptions
+    raise self.exception_info
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\util.py", line 93, in run
+    task(*args, **kwargs)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\__init__.py", line 688, in __retrieve_updates
+    updates = self.get_updates(offset=(self.last_update_id + 1),
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\__init__.py", line 660, in get_updates
+    json_updates = apihelper.get_updates(
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\apihelper.py", line 332, in get_updates
+    return _make_request(token, method_url, params=payload)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\apihelper.py", line 168, in _make_request
+    json_result = _check_result(method_name, result)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\apihelper.py", line 195, in _check_result
+    raise ApiTelegramException(method_name, result, result_json)
+telebot.apihelper.ApiTelegramException: A request to the Telegram API was unsuccessful. Error code: 409. Description: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+
+2025-05-01 12:16:03,597 - ERROR - Threaded polling exception: A request to the Telegram API was unsuccessful. Error code: 409. Description: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2025-05-01 12:16:03,599 - ERROR - Exception traceback:
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\urllib3\connectionpool.py", line 464, in _make_request
+    self._validate_conn(conn)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\urllib3\connectionpool.py", line 1093, in _validate_conn
+    conn.connect()
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\urllib3\connection.py", line 741, in connect
+    sock_and_verified = _ssl_wrap_socket_and_match_hostname(
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\urllib3\connection.py", line 920, in _ssl_wrap_socket_and_match_hostname
+    ssl_sock = ssl_wrap_socket(
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\urllib3\util\ssl_.py", line 480, in ssl_wrap_socket
+    ssl_sock = _ssl_wrap_socket_impl(sock, context, tls_in_tls, server_hostname)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\urllib3\util\ssl_.py", line 524, in _ssl_wrap_socket_impl
+    return ssl_context.wrap_socket(sock, server_hostname=server_hostname)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\ssl.py", line 512, in wrap_socket
+    return self.sslsocket_class._create(
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\ssl.py", line 1070, in _create
+    self.do_handshake()
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\ssl.py", line 1341, in do_handshake
+    self._sslobj.do_handshake()
+TimeoutError: _ssl.c:980: The handshake operation timed out
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\requests\adapters.py", line 667, in send
+    resp = conn.urlopen(
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\urllib3\connectionpool.py", line 841, in urlopen
+    retries = retries.increment(
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\urllib3\util\retry.py", line 474, in increment
+    raise reraise(type(error), error, _stacktrace)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\urllib3\util\util.py", line 39, in reraise
+    raise value
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\urllib3\connectionpool.py", line 787, in urlopen
+    response = self._make_request(
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\urllib3\connectionpool.py", line 488, in _make_request
+    raise new_e
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\urllib3\connectionpool.py", line 466, in _make_request
+    self._raise_timeout(err=e, url=url, timeout_value=conn.timeout)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\urllib3\connectionpool.py", line 367, in _raise_timeout
+    raise ReadTimeoutError(
+urllib3.exceptions.ReadTimeoutError: HTTPSConnectionPool(host='api.telegram.org', port=443): Read timed out. (read timeout=15)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Admin\Desktop\script py reg vps\bot.py", line 1141, in <module>
+    bot.polling(none_stop=True, interval=0, timeout=60)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\__init__.py", line 1198, in polling
+    self.__threaded_polling(non_stop=non_stop, interval=interval, timeout=timeout, long_polling_timeout=long_polling_timeout,
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\__init__.py", line 1273, in __threaded_polling
+    raise e
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\__init__.py", line 1235, in __threaded_polling
+    self.worker_pool.raise_exceptions()
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\util.py", line 150, in raise_exceptions
+    raise self.exception_info
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\util.py", line 93, in run
+    task(*args, **kwargs)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\__init__.py", line 9233, in _run_middlewares_and_handler
+    result = handler['function'](message)
+  File "C:\Users\Admin\Desktop\script py reg vps\bot.py", line 546, in start
+    bot.reply_to(message, LANGUAGES[lang]['welcome'] + "\n" +
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\__init__.py", line 5949, in reply_to
+    return self.send_message(message.chat.id, text, reply_parameters=reply_parameters, **kwargs)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\__init__.py", line 1800, in send_message
+    apihelper.send_message(
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\apihelper.py", line 275, in send_message
+    return _make_request(token, method_url, params=payload, method='post')
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\apihelper.py", line 162, in _make_request
+    result = _get_req_session().request(
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\requests\sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\requests\sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\requests\adapters.py", line 713, in send
+    raise ReadTimeout(e, request=request)
+requests.exceptions.ReadTimeout: HTTPSConnectionPool(host='api.telegram.org', port=443): Read timed out. (read timeout=15)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\__init__.py", line 1234, in __threaded_polling
+    polling_thread.raise_exceptions()
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\util.py", line 111, in raise_exceptions
+    raise self.exception_info
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\util.py", line 93, in run
+    task(*args, **kwargs)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\__init__.py", line 688, in __retrieve_updates
+    updates = self.get_updates(offset=(self.last_update_id + 1),
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\__init__.py", line 660, in get_updates
+    json_updates = apihelper.get_updates(
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\apihelper.py", line 332, in get_updates
+    return _make_request(token, method_url, params=payload)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\apihelper.py", line 168, in _make_request
+    json_result = _check_result(method_name, result)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\apihelper.py", line 195, in _check_result
+    raise ApiTelegramException(method_name, result, result_json)
+telebot.apihelper.ApiTelegramException: A request to the Telegram API was unsuccessful. Error code: 409. Description: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+
+2025-05-01 12:16:12,120 - ERROR - Threaded polling exception: A request to the Telegram API was unsuccessful. Error code: 409. Description: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2025-05-01 12:16:12,122 - ERROR - Exception traceback:
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\urllib3\connectionpool.py", line 464, in _make_request
+    self._validate_conn(conn)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\urllib3\connectionpool.py", line 1093, in _validate_conn
+    conn.connect()
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\urllib3\connection.py", line 741, in connect
+    sock_and_verified = _ssl_wrap_socket_and_match_hostname(
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\urllib3\connection.py", line 920, in _ssl_wrap_socket_and_match_hostname
+    ssl_sock = ssl_wrap_socket(
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\urllib3\util\ssl_.py", line 480, in ssl_wrap_socket
+    ssl_sock = _ssl_wrap_socket_impl(sock, context, tls_in_tls, server_hostname)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\urllib3\util\ssl_.py", line 524, in _ssl_wrap_socket_impl
+    return ssl_context.wrap_socket(sock, server_hostname=server_hostname)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\ssl.py", line 512, in wrap_socket
+    return self.sslsocket_class._create(
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\ssl.py", line 1070, in _create
+    self.do_handshake()
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\ssl.py", line 1341, in do_handshake
+    self._sslobj.do_handshake()
+TimeoutError: _ssl.c:980: The handshake operation timed out
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\requests\adapters.py", line 667, in send
+    resp = conn.urlopen(
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\urllib3\connectionpool.py", line 841, in urlopen
+    retries = retries.increment(
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\urllib3\util\retry.py", line 474, in increment
+    raise reraise(type(error), error, _stacktrace)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\urllib3\util\util.py", line 39, in reraise
+    raise value
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\urllib3\connectionpool.py", line 787, in urlopen
+    response = self._make_request(
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\urllib3\connectionpool.py", line 488, in _make_request
+    raise new_e
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\urllib3\connectionpool.py", line 466, in _make_request
+    self._raise_timeout(err=e, url=url, timeout_value=conn.timeout)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\urllib3\connectionpool.py", line 367, in _raise_timeout
+    raise ReadTimeoutError(
+urllib3.exceptions.ReadTimeoutError: HTTPSConnectionPool(host='api.telegram.org', port=443): Read timed out. (read timeout=15)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Admin\Desktop\script py reg vps\bot.py", line 1141, in <module>
+    bot.polling(none_stop=True, interval=0, timeout=60)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\__init__.py", line 1198, in polling
+    self.__threaded_polling(non_stop=non_stop, interval=interval, timeout=timeout, long_polling_timeout=long_polling_timeout,
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\__init__.py", line 1273, in __threaded_polling
+    raise e
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\__init__.py", line 1235, in __threaded_polling
+    self.worker_pool.raise_exceptions()
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\util.py", line 150, in raise_exceptions
+    raise self.exception_info
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\util.py", line 93, in run
+    task(*args, **kwargs)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\__init__.py", line 9233, in _run_middlewares_and_handler
+    result = handler['function'](message)
+  File "C:\Users\Admin\Desktop\script py reg vps\bot.py", line 546, in start
+    bot.reply_to(message, LANGUAGES[lang]['welcome'] + "\n" +
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\__init__.py", line 5949, in reply_to
+    return self.send_message(message.chat.id, text, reply_parameters=reply_parameters, **kwargs)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\__init__.py", line 1800, in send_message
+    apihelper.send_message(
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\apihelper.py", line 275, in send_message
+    return _make_request(token, method_url, params=payload, method='post')
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\apihelper.py", line 162, in _make_request
+    result = _get_req_session().request(
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\requests\sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\requests\sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\requests\adapters.py", line 713, in send
+    raise ReadTimeout(e, request=request)
+requests.exceptions.ReadTimeout: HTTPSConnectionPool(host='api.telegram.org', port=443): Read timed out. (read timeout=15)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\__init__.py", line 1234, in __threaded_polling
+    polling_thread.raise_exceptions()
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\util.py", line 111, in raise_exceptions
+    raise self.exception_info
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\util.py", line 93, in run
+    task(*args, **kwargs)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\__init__.py", line 688, in __retrieve_updates
+    updates = self.get_updates(offset=(self.last_update_id + 1),
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\__init__.py", line 660, in get_updates
+    json_updates = apihelper.get_updates(
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\apihelper.py", line 332, in get_updates
+    return _make_request(token, method_url, params=payload)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\apihelper.py", line 168, in _make_request
+    json_result = _check_result(method_name, result)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\apihelper.py", line 195, in _check_result
+    raise ApiTelegramException(method_name, result, result_json)
+telebot.apihelper.ApiTelegramException: A request to the Telegram API was unsuccessful. Error code: 409. Description: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+
+2025-05-01 12:16:25,640 - ERROR - Threaded polling exception: A request to the Telegram API was unsuccessful. Error code: 409. Description: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2025-05-01 12:16:25,642 - ERROR - Exception traceback:
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\urllib3\connectionpool.py", line 464, in _make_request
+    self._validate_conn(conn)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\urllib3\connectionpool.py", line 1093, in _validate_conn
+    conn.connect()
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\urllib3\connection.py", line 741, in connect
+    sock_and_verified = _ssl_wrap_socket_and_match_hostname(
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\urllib3\connection.py", line 920, in _ssl_wrap_socket_and_match_hostname
+    ssl_sock = ssl_wrap_socket(
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\urllib3\util\ssl_.py", line 480, in ssl_wrap_socket
+    ssl_sock = _ssl_wrap_socket_impl(sock, context, tls_in_tls, server_hostname)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\urllib3\util\ssl_.py", line 524, in _ssl_wrap_socket_impl
+    return ssl_context.wrap_socket(sock, server_hostname=server_hostname)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\ssl.py", line 512, in wrap_socket
+    return self.sslsocket_class._create(
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\ssl.py", line 1070, in _create
+    self.do_handshake()
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\ssl.py", line 1341, in do_handshake
+    self._sslobj.do_handshake()
+TimeoutError: _ssl.c:980: The handshake operation timed out
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\requests\adapters.py", line 667, in send
+    resp = conn.urlopen(
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\urllib3\connectionpool.py", line 841, in urlopen
+    retries = retries.increment(
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\urllib3\util\retry.py", line 474, in increment
+    raise reraise(type(error), error, _stacktrace)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\urllib3\util\util.py", line 39, in reraise
+    raise value
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\urllib3\connectionpool.py", line 787, in urlopen
+    response = self._make_request(
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\urllib3\connectionpool.py", line 488, in _make_request
+    raise new_e
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\urllib3\connectionpool.py", line 466, in _make_request
+    self._raise_timeout(err=e, url=url, timeout_value=conn.timeout)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\urllib3\connectionpool.py", line 367, in _raise_timeout
+    raise ReadTimeoutError(
+urllib3.exceptions.ReadTimeoutError: HTTPSConnectionPool(host='api.telegram.org', port=443): Read timed out. (read timeout=15)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Admin\Desktop\script py reg vps\bot.py", line 1141, in <module>
+    bot.polling(none_stop=True, interval=0, timeout=60)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\__init__.py", line 1198, in polling
+    self.__threaded_polling(non_stop=non_stop, interval=interval, timeout=timeout, long_polling_timeout=long_polling_timeout,
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\__init__.py", line 1273, in __threaded_polling
+    raise e
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\__init__.py", line 1235, in __threaded_polling
+    self.worker_pool.raise_exceptions()
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\util.py", line 150, in raise_exceptions
+    raise self.exception_info
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\util.py", line 93, in run
+    task(*args, **kwargs)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\__init__.py", line 9233, in _run_middlewares_and_handler
+    result = handler['function'](message)
+  File "C:\Users\Admin\Desktop\script py reg vps\bot.py", line 546, in start
+    bot.reply_to(message, LANGUAGES[lang]['welcome'] + "\n" +
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\__init__.py", line 5949, in reply_to
+    return self.send_message(message.chat.id, text, reply_parameters=reply_parameters, **kwargs)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\__init__.py", line 1800, in send_message
+    apihelper.send_message(
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\apihelper.py", line 275, in send_message
+    return _make_request(token, method_url, params=payload, method='post')
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\apihelper.py", line 162, in _make_request
+    result = _get_req_session().request(
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\requests\sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\requests\sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\requests\adapters.py", line 713, in send
+    raise ReadTimeout(e, request=request)
+requests.exceptions.ReadTimeout: HTTPSConnectionPool(host='api.telegram.org', port=443): Read timed out. (read timeout=15)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\__init__.py", line 1234, in __threaded_polling
+    polling_thread.raise_exceptions()
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\util.py", line 111, in raise_exceptions
+    raise self.exception_info
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\util.py", line 93, in run
+    task(*args, **kwargs)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\__init__.py", line 688, in __retrieve_updates
+    updates = self.get_updates(offset=(self.last_update_id + 1),
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\__init__.py", line 660, in get_updates
+    json_updates = apihelper.get_updates(
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\apihelper.py", line 332, in get_updates
+    return _make_request(token, method_url, params=payload)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\apihelper.py", line 168, in _make_request
+    json_result = _check_result(method_name, result)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\apihelper.py", line 195, in _check_result
+    raise ApiTelegramException(method_name, result, result_json)
+telebot.apihelper.ApiTelegramException: A request to the Telegram API was unsuccessful. Error code: 409. Description: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+
+2025-05-01 12:16:46,184 - ERROR - Threaded polling exception: A request to the Telegram API was unsuccessful. Error code: 409. Description: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2025-05-01 12:16:46,187 - ERROR - Exception traceback:
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\urllib3\connectionpool.py", line 464, in _make_request
+    self._validate_conn(conn)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\urllib3\connectionpool.py", line 1093, in _validate_conn
+    conn.connect()
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\urllib3\connection.py", line 741, in connect
+    sock_and_verified = _ssl_wrap_socket_and_match_hostname(
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\urllib3\connection.py", line 920, in _ssl_wrap_socket_and_match_hostname
+    ssl_sock = ssl_wrap_socket(
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\urllib3\util\ssl_.py", line 480, in ssl_wrap_socket
+    ssl_sock = _ssl_wrap_socket_impl(sock, context, tls_in_tls, server_hostname)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\urllib3\util\ssl_.py", line 524, in _ssl_wrap_socket_impl
+    return ssl_context.wrap_socket(sock, server_hostname=server_hostname)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\ssl.py", line 512, in wrap_socket
+    return self.sslsocket_class._create(
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\ssl.py", line 1070, in _create
+    self.do_handshake()
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\ssl.py", line 1341, in do_handshake
+    self._sslobj.do_handshake()
+TimeoutError: _ssl.c:980: The handshake operation timed out
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\requests\adapters.py", line 667, in send
+    resp = conn.urlopen(
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\urllib3\connectionpool.py", line 841, in urlopen
+    retries = retries.increment(
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\urllib3\util\retry.py", line 474, in increment
+    raise reraise(type(error), error, _stacktrace)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\urllib3\util\util.py", line 39, in reraise
+    raise value
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\urllib3\connectionpool.py", line 787, in urlopen
+    response = self._make_request(
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\urllib3\connectionpool.py", line 488, in _make_request
+    raise new_e
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\urllib3\connectionpool.py", line 466, in _make_request
+    self._raise_timeout(err=e, url=url, timeout_value=conn.timeout)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\urllib3\connectionpool.py", line 367, in _raise_timeout
+    raise ReadTimeoutError(
+urllib3.exceptions.ReadTimeoutError: HTTPSConnectionPool(host='api.telegram.org', port=443): Read timed out. (read timeout=15)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Admin\Desktop\script py reg vps\bot.py", line 1141, in <module>
+    bot.polling(none_stop=True, interval=0, timeout=60)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\__init__.py", line 1198, in polling
+    self.__threaded_polling(non_stop=non_stop, interval=interval, timeout=timeout, long_polling_timeout=long_polling_timeout,
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\__init__.py", line 1273, in __threaded_polling
+    raise e
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\__init__.py", line 1235, in __threaded_polling
+    self.worker_pool.raise_exceptions()
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\util.py", line 150, in raise_exceptions
+    raise self.exception_info
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\util.py", line 93, in run
+    task(*args, **kwargs)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\__init__.py", line 9233, in _run_middlewares_and_handler
+    result = handler['function'](message)
+  File "C:\Users\Admin\Desktop\script py reg vps\bot.py", line 546, in start
+    bot.reply_to(message, LANGUAGES[lang]['welcome'] + "\n" +
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\__init__.py", line 5949, in reply_to
+    return self.send_message(message.chat.id, text, reply_parameters=reply_parameters, **kwargs)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\__init__.py", line 1800, in send_message
+    apihelper.send_message(
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\apihelper.py", line 275, in send_message
+    return _make_request(token, method_url, params=payload, method='post')
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\apihelper.py", line 162, in _make_request
+    result = _get_req_session().request(
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\requests\sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\requests\sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\requests\adapters.py", line 713, in send
+    raise ReadTimeout(e, request=request)
+requests.exceptions.ReadTimeout: HTTPSConnectionPool(host='api.telegram.org', port=443): Read timed out. (read timeout=15)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\__init__.py", line 1234, in __threaded_polling
+    polling_thread.raise_exceptions()
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\util.py", line 111, in raise_exceptions
+    raise self.exception_info
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\util.py", line 93, in run
+    task(*args, **kwargs)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\__init__.py", line 688, in __retrieve_updates
+    updates = self.get_updates(offset=(self.last_update_id + 1),
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\__init__.py", line 660, in get_updates
+    json_updates = apihelper.get_updates(
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\apihelper.py", line 332, in get_updates
+    return _make_request(token, method_url, params=payload)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\apihelper.py", line 168, in _make_request
+    json_result = _check_result(method_name, result)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\apihelper.py", line 195, in _check_result
+    raise ApiTelegramException(method_name, result, result_json)
+telebot.apihelper.ApiTelegramException: A request to the Telegram API was unsuccessful. Error code: 409. Description: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+
+2025-05-01 12:17:21,984 - ERROR - Threaded polling exception: A request to the Telegram API was unsuccessful. Error code: 409. Description: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2025-05-01 12:17:21,985 - ERROR - Exception traceback:
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\urllib3\connectionpool.py", line 464, in _make_request
+    self._validate_conn(conn)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\urllib3\connectionpool.py", line 1093, in _validate_conn
+    conn.connect()
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\urllib3\connection.py", line 741, in connect
+    sock_and_verified = _ssl_wrap_socket_and_match_hostname(
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\urllib3\connection.py", line 920, in _ssl_wrap_socket_and_match_hostname
+    ssl_sock = ssl_wrap_socket(
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\urllib3\util\ssl_.py", line 480, in ssl_wrap_socket
+    ssl_sock = _ssl_wrap_socket_impl(sock, context, tls_in_tls, server_hostname)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\urllib3\util\ssl_.py", line 524, in _ssl_wrap_socket_impl
+    return ssl_context.wrap_socket(sock, server_hostname=server_hostname)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\ssl.py", line 512, in wrap_socket
+    return self.sslsocket_class._create(
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\ssl.py", line 1070, in _create
+    self.do_handshake()
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\ssl.py", line 1341, in do_handshake
+    self._sslobj.do_handshake()
+TimeoutError: _ssl.c:980: The handshake operation timed out
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\requests\adapters.py", line 667, in send
+    resp = conn.urlopen(
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\urllib3\connectionpool.py", line 841, in urlopen
+    retries = retries.increment(
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\urllib3\util\retry.py", line 474, in increment
+    raise reraise(type(error), error, _stacktrace)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\urllib3\util\util.py", line 39, in reraise
+    raise value
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\urllib3\connectionpool.py", line 787, in urlopen
+    response = self._make_request(
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\urllib3\connectionpool.py", line 488, in _make_request
+    raise new_e
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\urllib3\connectionpool.py", line 466, in _make_request
+    self._raise_timeout(err=e, url=url, timeout_value=conn.timeout)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\urllib3\connectionpool.py", line 367, in _raise_timeout
+    raise ReadTimeoutError(
+urllib3.exceptions.ReadTimeoutError: HTTPSConnectionPool(host='api.telegram.org', port=443): Read timed out. (read timeout=15)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Admin\Desktop\script py reg vps\bot.py", line 1141, in <module>
+    bot.polling(none_stop=True, interval=0, timeout=60)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\__init__.py", line 1198, in polling
+    self.__threaded_polling(non_stop=non_stop, interval=interval, timeout=timeout, long_polling_timeout=long_polling_timeout,
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\__init__.py", line 1273, in __threaded_polling
+    raise e
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\__init__.py", line 1235, in __threaded_polling
+    self.worker_pool.raise_exceptions()
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\util.py", line 150, in raise_exceptions
+    raise self.exception_info
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\util.py", line 93, in run
+    task(*args, **kwargs)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\__init__.py", line 9233, in _run_middlewares_and_handler
+    result = handler['function'](message)
+  File "C:\Users\Admin\Desktop\script py reg vps\bot.py", line 546, in start
+    bot.reply_to(message, LANGUAGES[lang]['welcome'] + "\n" +
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\__init__.py", line 5949, in reply_to
+    return self.send_message(message.chat.id, text, reply_parameters=reply_parameters, **kwargs)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\__init__.py", line 1800, in send_message
+    apihelper.send_message(
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\apihelper.py", line 275, in send_message
+    return _make_request(token, method_url, params=payload, method='post')
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\apihelper.py", line 162, in _make_request
+    result = _get_req_session().request(
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\requests\sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\requests\sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\requests\adapters.py", line 713, in send
+    raise ReadTimeout(e, request=request)
+requests.exceptions.ReadTimeout: HTTPSConnectionPool(host='api.telegram.org', port=443): Read timed out. (read timeout=15)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\__init__.py", line 1234, in __threaded_polling
+    polling_thread.raise_exceptions()
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\util.py", line 111, in raise_exceptions
+    raise self.exception_info
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\util.py", line 93, in run
+    task(*args, **kwargs)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\__init__.py", line 688, in __retrieve_updates
+    updates = self.get_updates(offset=(self.last_update_id + 1),
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\__init__.py", line 660, in get_updates
+    json_updates = apihelper.get_updates(
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\apihelper.py", line 332, in get_updates
+    return _make_request(token, method_url, params=payload)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\apihelper.py", line 168, in _make_request
+    json_result = _check_result(method_name, result)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310-32\lib\site-packages\telebot\apihelper.py", line 195, in _check_result
+    raise ApiTelegramException(method_name, result, result_json)
+telebot.apihelper.ApiTelegramException: A request to the Telegram API was unsuccessful. Error code: 409. Description: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+
